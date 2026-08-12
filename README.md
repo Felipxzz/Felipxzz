@@ -1,116 +1,443 @@
-<!-- BANNER -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                         BANNER                                  -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ladymnria/ladymnria/main/bannerjpg.jpg" width="100%" alt="banner"/>
+
+<img src="https://raw.githubusercontent.com/ladymnria/ladymnria/main/bannerjpg.jpg" width="100%" alt="Banner"/>
+
 </div>
 
-<!-- TITLE -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                         TÍTULO                                  -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=26&pause=2000&color=C9A84C&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Fear+the+old+blood.;Seek+Paleblood+to+transcend+the+Hunt." alt="Typing SVG"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=27&pause=1800&color=C9A84C&center=true&vCenter=true&width=750&lines=FELIPXZZ;DESENVOLVEDOR+FULL-STACK;JAVASCRIPT+%7C+TYPESCRIPT+%7C+PYTHON;REACT+%7C+NODE.JS+%7C+SQL;CODE.+CREATE.+EVOLVE." alt="Typing Animation"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-ONLINE-C9A84C?style=for-the-badge&labelColor=0D0D0D"/>
+<img src="https://img.shields.io/badge/FOCO-DESENVOLVIMENTO%20WEB-C9A84C?style=for-the-badge&labelColor=0D0D0D"/>
+<img src="https://img.shields.io/badge/LOCALIZAÇÃO-BRASIL-C9A84C?style=for-the-badge&labelColor=0D0D0D"/>
+
 </div>
 
 <br/>
 
-<!-- CONTACT -->
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU_LINKEDIN)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-1a1a1a?style=flat-square&logo=vercel&logoColor=c9a84c)](https://SEU_PORTFOLIO.com)
-
-</div>
-
-<br/>
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                         PERFIL                                  -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=ladymnria&style=flat-square&color=c9a84c&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=Felipxzz&style=flat-square&color=c9a84c&label=VISUALIZAÇÕES+DO+PERFIL)
 
 </div>
 
 ---
 
-**Full-Stack Developer**
-
-> *"We are born of the blood, made men by the blood, undone by the blood."*
-
-Currently deepening my studies in **Python**, **SQL** and **web development**, applying this knowledge to real personal projects — automation bots, portfolios, and web tools.
-
-I also have experience with **HTML**, **CSS**, **JavaScript**, **React**, **Node.js**, **Git** and am currently exploring **AWS & Cloud Computing**.
-
-<img align="right" width="240px" src="https://raw.githubusercontent.com/ladymnria/ladymnria/main/charpng.jpg" alt="character"/>
-
-<br clear="right"/>
-
-
-◈  Class     →  Full-Stack Developer
-◈  Origin    →  Brazil 🇧🇷
-◈  Covenant  →  Open Source
-◈  Build     →  INT / DEX
-◈  Status    →  Hunter. Refuses to go hollow.
-
----
-
-## Technologies
+# 🗡️ Sobre Mim
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-111?style=for-the-badge&logo=python&logoColor=c9a84c)
-![JavaScript](https://img.shields.io/badge/JavaScript-111?style=for-the-badge&logo=javascript&logoColor=c9a84c)
-![TypeScript](https://img.shields.io/badge/TypeScript-111?style=for-the-badge&logo=typescript&logoColor=c9a84c)
-![React](https://img.shields.io/badge/React-111?style=for-the-badge&logo=react&logoColor=c9a84c)
-![Node.js](https://img.shields.io/badge/Node.js-111?style=for-the-badge&logo=nodedotjs&logoColor=c9a84c)
-![SQL](https://img.shields.io/badge/SQL-111?style=for-the-badge&logo=postgresql&logoColor=c9a84c)
-![HTML5](https://img.shields.io/badge/HTML5-111?style=for-the-badge&logo=html5&logoColor=c9a84c)
-![CSS3](https://img.shields.io/badge/CSS3-111?style=for-the-badge&logo=css3&logoColor=c9a84c)
-![Git](https://img.shields.io/badge/Git-111?style=for-the-badge&logo=git&logoColor=c9a84c)
-![GitHub](https://img.shields.io/badge/GitHub-111?style=for-the-badge&logo=github&logoColor=c9a84c)
-![AWS](https://img.shields.io/badge/AWS-111?style=for-the-badge&logo=amazonaws&logoColor=c9a84c)
-![VSCode](https://img.shields.io/badge/VSCode-111?style=for-the-badge&logo=visualstudiocode&logoColor=c9a84c)
+> **"Todo grande projeto começa com uma ideia. O código transforma essa ideia em realidade."**
 
 </div>
 
+Sou **Felipxzz**, desenvolvedor focado em **programação e desenvolvimento web**.
+
+Estou constantemente estudando novas tecnologias e transformando meus conhecimentos em projetos reais, buscando evoluir tanto no desenvolvimento **Front-End** quanto **Back-End**.
+
+Atualmente trabalho e estudo principalmente com:
+
+**JavaScript • TypeScript • Python • SQL • React • Node.js • HTML • CSS • JSON**
+
+Tenho interesse em criar **sistemas web, aplicações interativas, APIs, interfaces modernas e projetos que resolvam problemas reais**.
+
+```text
+╔════════════════════════════════════════════════════╗
+║                    FELIPXZZ // DEV                 ║
+╠════════════════════════════════════════════════════╣
+║                                                    ║
+║  Classe       → Desenvolvedor Full-Stack          ║
+║  Origem       → Brasil 🇧🇷                         ║
+║  Especialidade→ Desenvolvimento Web                ║
+║  Front-End    → React • TypeScript • JavaScript   ║
+║  Back-End     → Node.js • Python                   ║
+║  Database     → SQL                                ║
+║  Data         → JSON                               ║
+║  Status       → Sempre evoluindo                   ║
+║                                                    ║
+╚════════════════════════════════════════════════════╝
+```
+
 ---
 
-## Statistics
+# ⚔️ Tech Stack
+
+## 🎨 Front-End
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=ladymnria&theme=dark&ring=c9a84c&fire=c9a84c&currStreakLabel=c9a84c&background=0d0d0d&border=2a2a2a&stroke=2a2a2a&dates=888888&sideLabels=c9a84c" alt="streak"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react" />
 
 <br/><br/>
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=ladymnria&show_icons=true&theme=dark&title_color=c9a84c&icon_color=c9a84c&text_color=cccccc&bg_color=0d0d0d&border_color=2a2a2a&count_private=true"/>
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ladymnria&layout=compact&theme=dark&title_color=c9a84c&text_color=cccccc&bg_color=0d0d0d&border_color=2a2a2a"/>
+![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=C9A84C)
+![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=C9A84C)
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=C9A84C)
+![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=C9A84C)
+![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=C9A84C)
+
+</div>
+
+## ⚙️ Back-End
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=nodejs,python" />
+
+<br/><br/>
+
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=C9A84C)
+![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=C9A84C)
+
+</div>
+
+## 🗄️ Banco de Dados & Dados
+
+<div align="center">
+
+![SQL](https://img.shields.io/badge/SQL-111111?style=for-the-badge&logo=postgresql&logoColor=C9A84C)
+![JSON](https://img.shields.io/badge/JSON-111111?style=for-the-badge&logo=json&logoColor=C9A84C)
+
+</div>
+
+## 🛠️ Ferramentas
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+<br/><br/>
+
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=C9A84C)
+![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=C9A84C)
+![VS Code](https://img.shields.io/badge/VS%20Code-111111?style=for-the-badge&logo=visualstudiocode&logoColor=C9A84C)
 
 </div>
 
 ---
 
-## 📜 Contribution Graph
+# 🧠 Áreas de Interesse
+
+```text
+╔════════════════════════════════════════════════════╗
+║                                                    ║
+║  🌐 Desenvolvimento Web                            ║
+║  ⚛️  Aplicações com React                          ║
+║  🟨 JavaScript / TypeScript                        ║
+║  🟢 APIs e Back-End com Node.js                    ║
+║  🐍 Programação com Python                         ║
+║  🗄️  Banco de Dados / SQL                          ║
+║  🎨 UI / UX                                        ║
+║  📱 Desenvolvimento Responsivo                     ║
+║  🔧 Sistemas e aplicações                          ║
+║                                                    ║
+╚════════════════════════════════════════════════════╝
+```
+
+---
+
+# 🗡️ Projetos em Destaque
+
+## 💈 Barbearia Barbosa
+
+**Projeto desenvolvido como Trabalho de Conclusão de Curso (TCC).**
+
+Sistema web desenvolvido com foco em uma experiência digital moderna para uma barbearia.
+
+### Tecnologias
+
+`HTML` `CSS` `JavaScript` `Node.js`
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ladymnria&bg_color=0d0d0d&color=c9a84c&line=c9a84c&point=ffffff&area=true&area_color=1a1200&hide_border=false&border_color=2a2a2a&title_color=c9a84c)](https://github.com/ladymnria)
+<a href="https://github.com/Felipxzz/Barbearia-Barbosa-">
+
+<img src="https://img.shields.io/badge/VER%20PROJETO-0D0D0D?style=for-the-badge&logo=github&logoColor=C9A84C"/>
+
+</a>
 
 </div>
 
 ---
 
-## 🕯️ Bonfires Lit — Education
+## 📦 JSON Projects
 
-| | Course | Status |
-|:---:|:---|:---:|
-| ◈ | SEU CURSO 1 | 🔄 In Progress |
-| ◈ | SEU CURSO 2 | 🔄 In Progress |
-| ◈ | SEU CURSO 3 | ✅ Complete |
-| ◈ | SEU CURSO 4 | ✅ Complete |
+Repositório dedicado aos meus **estudos, exercícios e projetos relacionados a JSON**, estruturação de dados e desenvolvimento web.
 
----
+### Tecnologias
 
-## 🗡️ Featured Projects
+`JSON` `JavaScript` `Node.js`
 
 <div align="center">
 
-[![SEU_REPO](https://github-readme-stats.vercel.app/api/pin/?username=ladymnria&repo=SEU_REPO&theme=dark&title_color=c9a84c&text_color=cccccc&bg_color=0d0d0d&border_color=2a2a2a&icon_color=c9a84c)](https://github.com/ladymnria/SEU_REPO)
+<a href="https://github.com/Felipxzz/json-projects">
+
+<img src="https://img.shields.io/badge/VER%20PROJETO-0D0D0D?style=for-the-badge&logo=github&logoColor=C9A84C"/>
+
+</a>
+
+</div>
+
+---
+
+## 🌐 HTML & CSS Studies
+
+Repositório com estudos, exercícios e projetos de **HTML e CSS**, explorando estrutura, estilização, layouts e responsividade.
+
+### Tecnologias
+
+`HTML` `CSS` `JavaScript`
+
+<div align="center">
+
+<a href="https://github.com/Felipxzz/html">
+
+<img src="https://img.shields.io/badge/VER%20PROJETO-0D0D0D?style=for-the-badge&logo=github&logoColor=C9A84C"/>
+
+</a>
+
+</div>
+
+---
+
+## 🐍 Python Exercises
+
+Repositório com exercícios e práticas de **Python**, focados em lógica de programação, algoritmos e fundamentos da linguagem.
+
+### Tecnologia
+
+`Python`
+
+<div align="center">
+
+<a href="https://github.com/Felipxzz/Exercícios-Python">
+
+<img src="https://img.shields.io/badge/VER%20PROJETO-0D0D0D?style=for-the-badge&logo=github&logoColor=C9A84C"/>
+
+</a>
+
+</div>
+
+---
+
+## 💜 C# Studies
+
+Repositório dedicado aos meus estudos, aulas e exercícios de **C#**, incluindo lógica de programação, estruturas condicionais, repetição e fundamentos da linguagem.
+
+### Tecnologias
+
+`C#` `.NET`
+
+<div align="center">
+
+<a href="https://github.com/Felipxzz/aulaCSharp">
+
+<img src="https://img.shields.io/badge/VER%20PROJETO-0D0D0D?style=for-the-badge&logo=github&logoColor=C9A84C"/>
+
+</a>
+
+</div>
+
+---
+
+# 🎯 Objetivos Atuais
+
+```text
+╔════════════════════════════════════════════════════╗
+║                 OBJETIVOS // 2026                  ║
+╠════════════════════════════════════════════════════╣
+║                                                    ║
+║  ◈ Evoluir em JavaScript                           ║
+║  ◈ Aprofundar TypeScript                           ║
+║  ◈ Desenvolver aplicações com React               ║
+║  ◈ Evoluir no Back-End com Node.js                ║
+║  ◈ Aprimorar Python                                ║
+║  ◈ Aprofundar conhecimentos em SQL                ║
+║  ◈ Criar projetos mais completos                  ║
+║  ◈ Melhorar UI/UX                                  ║
+║  ◈ Criar APIs e sistemas web                       ║
+║  ◈ Construir um portfólio profissional            ║
+║                                                    ║
+╚════════════════════════════════════════════════════╝
+```
+
+---
+
+# 🖥️ Sistema de Desenvolvimento
+
+```text
+> inicializando FELIPXZZ.DEV...
+
+[████████████████████████████████████] 100%
+
+> carregando tecnologias...
+> JavaScript       [ONLINE]
+> TypeScript       [ONLINE]
+> React            [ONLINE]
+> Node.js          [ONLINE]
+> Python           [ONLINE]
+> SQL              [ONLINE]
+> HTML             [ONLINE]
+> CSS              [ONLINE]
+> JSON             [ONLINE]
+
+> carregando projetos...
+> Barbearia Barbosa [ONLINE]
+
+> status:
+> ████████████████████████████████████
+> SISTEMA OPERACIONAL — DESENVOLVEDOR
+```
+
+---
+
+# 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Felipxzz&show_icons=true&hide_border=false&count_private=true&include_all_commits=true&theme=dark&title_color=C9A84C&icon_color=C9A84C&text_color=CCCCCC&bg_color=0D0D0D&border_color=2A2A2A"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Felipxzz&layout=compact&langs_count=8&hide_border=false&theme=dark&title_color=C9A84C&text_color=CCCCCC&bg_color=0D0D0D&border_color=2A2A2A"/>
+
+</div>
+
+---
+
+# 🔥 Sequência de Contribuições
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Felipxzz&theme=dark&background=0D0D0D&border=2A2A2A&stroke=2A2A2A&ring=C9A84C&fire=C9A84C&currStreakLabel=C9A84C&sideLabels=C9A84C&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+# 📜 Gráfico de Atividade
+
+<div align="center">
+
+[![Gráfico de Atividade](https://github-readme-activity-graph.vercel.app/graph?username=Felipxzz&bg_color=0D0D0D&color=C9A84C&line=C9A84C&point=FFFFFF&area=true&area_color=1A1200&hide_border=false&border_color=2A2A2A&title_color=C9A84C)](https://github.com/Felipxzz)
+
+</div>
+
+---
+
+# 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Felipxzz&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7"/>
+
+</div>
+
+---
+
+# 🐍 Snake Contribution
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Felipxzz/Felipxzz/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation"/>
+
+</div>
+
+---
+
+# 📚 Minha Jornada
+
+```text
+                 ┌───────────────┐
+                 │    COMEÇO     │
+                 └───────┬───────┘
+                         │
+                         ▼
+                 ┌───────────────┐
+                 │    APRENDER   │
+                 └───────┬───────┘
+                         │
+                         ▼
+                 ┌───────────────┐
+                 │    PRATICAR   │
+                 └───────┬───────┘
+                         │
+                         ▼
+                 ┌───────────────┐
+                 │     CRIAR     │
+                 └───────┬───────┘
+                         │
+                         ▼
+                 ┌───────────────┐
+                 │    TESTAR     │
+                 └───────┬───────┘
+                         │
+                         ▼
+                 ┌───────────────┐
+                 │    CORRIGIR   │
+                 └───────┬───────┘
+                         │
+                         ▼
+                 ┌───────────────┐
+                 │    EVOLUIR    │
+                 └───────┬───────┘
+                         │
+                         ▼
+                 ┌───────────────┐
+                 │    CONSTRUIR  │
+                 └───────────────┘
+```
+
+---
+
+# 🌐 Conecte-se Comigo
+
+<div align="center">
+
+<a href="https://github.com/Felipxzz">
+
+<img src="https://img.shields.io/badge/GitHub-Felipxzz-0D0D0D?style=for-the-badge&logo=github&logoColor=C9A84C"/>
+
+</a>
+
+<!-- Adicione suas outras redes abaixo quando quiser -->
+
+</div>
+
+---
+
+# 🧩 Filosofia
+
+<div align="center">
+
+```text
+CODE
+  ↓
+CREATE
+  ↓
+FAIL
+  ↓
+LEARN
+  ↓
+DEBUG
+  ↓
+IMPROVE
+  ↓
+EVOLVE
+```
 
 </div>
 
@@ -118,6 +445,14 @@ I also have experience with **HTML**, **CSS**, **JavaScript**, **React**, **Node
 
 <div align="center">
 
-*† Seek Paleblood to transcend the Hunt †*
+### ⚡ CODE • CREATE • LEARN • EVOLVE
+
+<br/>
+
+*“O código é apenas o começo.”*
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9A84C,50:1A1200,100:0D0D0D&height=120&section=footer"/>
 
 </div>
