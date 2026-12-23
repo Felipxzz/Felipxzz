@@ -46,7 +46,7 @@
 
 </div>
 
-Sou **Felipxzz**, desenvolvedor focado em **programação e desenvolvimento web**.
+Me chamo **Felipe**, desenvolvedor focado em **programação e desenvolvimento web**.
 
 Estou constantemente estudando novas tecnologias e transformando meus conhecimentos em projetos reais, buscando evoluir tanto no desenvolvimento **Front-End** quanto **Back-End**.
 
